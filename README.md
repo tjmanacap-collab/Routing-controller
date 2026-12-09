@@ -9,7 +9,7 @@ A controller that rebuilds every router's forwarding table when links fail or re
 The Dijkstra solver, graph storage, snapshot store, JSON and socket handling, the unit tests and the topology simulator.
 
 ## Build and run
-Requires Java 21.
+Requires Java 21, plus Python 3 for the simulator.
 
 ```bash
 javac --release 21 cpe.java ForwardingTests.java
